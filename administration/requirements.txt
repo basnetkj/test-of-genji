@@ -1,0 +1,4 @@
+# The Test of Genji — Administration Requirements
+# No external dependencies required for the basic CLI.
+# Python standard library only.
+python>=3.8

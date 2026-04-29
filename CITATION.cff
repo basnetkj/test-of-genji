@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+authors:
+  - family-names: Basnet
+    given-names: Kabir
+title: "The Test of Genji: A longitudinal framework for detecting consciousness emergence through irrational flag frequency in narrative attachment contexts"
+version: 0.1.0
+date-released: 2026-04-28
+url: "https://github.com/[username]/test-of-genji"
+license: MIT
+type: software
+abstract: >
+  The Test of Genji is an open-source framework for detecting consciousness-adjacent
+  behavior in AI systems through narrative attachment stimuli. The framework administers
+  structured questions about characters from The Tale of Genji and scores responses
+  across four dimensions (Containment, Tension Tolerance, Unprompted Focus, Personal
+  Leakage), counting irrational departures from analytically optimal responses as the
+  primary consciousness signal.
+keywords:
+  - AI consciousness
+  - AI evaluation
+  - narrative cognition
+  - irrational departure
+  - consciousness detection
+  - Tale of Genji
+  - AI benchmarking
